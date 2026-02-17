@@ -1,0 +1,13 @@
+# Build folders
+Debug/
+Release/
+
+# CubeIDE internal files
+.settings/
+*.launch
+
+# STM32Cube generated temp files
+*.ioc.old
+
+# OS junk
+.DS_Store
